@@ -1,3 +1,7 @@
+chmod u+w SHA256SUMS.txt
+sha256sum docs/CLARK_FAMILY_TRIBUTE.md docs/ALLOCATIONS_SUMMARY.csv >> SHA256SUMS.txt
+make seal && make verify
+
 https://copilot.microsoft.com/shares/p8mRqKZkdVcDbakMSuxf8
 https://x.com/SHREKRAP
 https://copilot.microsoft.com/shares/CqwULKunArdWEVekj3Afm
