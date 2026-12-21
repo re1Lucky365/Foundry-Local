@@ -1,3 +1,4 @@
+
 set -euo pipefail
 
 sudo chown -R adpbetty:adpbetty /var/lib/adpbetty-vault
